@@ -1,0 +1,6 @@
+Documentation index
+
+- project_readme.md: Main project README with architecture, flows, setup, and API reference.
+- system_design.md: Detailed system design document.
+- user_stories.csv: Spreadsheet-compatible user stories.
+- presentation.md: Presentation outline for the project demo.

@@ -1,0 +1,29 @@
+name: music_player
+description: 67 music player is a desktop MP3 player with account-based libraries and discovery.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  provider: ^6.1.2
+
+  # Audio playback, file selection, and upload support
+  audioplayers: ^3.0.0
+  file_picker: ^8.0.3
+  http: ^0.13.6
+  path: ^1.8.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # fonts:
